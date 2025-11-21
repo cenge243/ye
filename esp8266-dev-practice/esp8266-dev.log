@@ -1,0 +1,238 @@
+P-CAD Schematic ASCII File Export Log :
+      Information : Start export of symbol definitions for parts
+      Warning :     Symbol name [AMS1117-3.3], mode [Normal], part [1] changed to [AMS1117-3.3_1_N]
+      Warning :     Round rectangle [-350mil : -200mil]-[350mil : 200mil] exported as lines.
+      Warning :     Symbol name [C0805], mode [Normal], part [1] changed to [C0805_1_N]
+      Warning :     Symbol name [AC220-DC5], mode [Normal], part [1] changed to [AC220-DC5_1_N]
+      Warning :     Rectangle [-300mil : 0mil]-[300mil : 400mil] exported as lines.
+      Warning :     Symbol name [OLED◊˘], mode [Normal], part [1] changed to [OLED◊˘_1_N]
+      Warning :     Rectangle [200mil : 0mil]-[500mil : 500mil] exported as lines.
+      Warning :     Symbol name [OLED∆¡ƒª], mode [Normal], part [1] changed to [OLED∆¡ƒª_1_N]
+      Warning :     Rectangle [0mil : 0mil]-[400mil : 100mil] exported as lines.
+      Warning :     Symbol name [CH340C], mode [Normal], part [1] changed to [CH340C_1_N]
+      Warning :     Rectangle [0mil : -900mil]-[600mil : 0mil] exported as lines.
+      Warning :     Symbol name [R0805], mode [Normal], part [1] changed to [R0805_1_N]
+      Warning :     Symbol name [SW-PB], mode [Normal], part [1] changed to [SW-PB_1_N]
+      Warning :     Elliptical arc at position [30mil : -100mil] converted to circular arc
+      Warning :     Elliptical arc at position [270mil : -100mil] converted to circular arc
+      Warning :     Symbol name [RK09K], mode [Normal], part [1] changed to [RK09K_1_N]
+      Warning :     Symbol name [NPN], mode [Normal], part [1] changed to [NPN_1_N]
+      Warning :     Symbol name [BEEP], mode [Normal], part [1] changed to [BEEP_1_N]
+      Warning :     Rectangle [-100mil : -100mil]-[0mil : 100mil] exported as lines.
+      Warning :     Symbol name [RELAY], mode [Normal], part [1] changed to [RELAY_1_N]
+      Warning :     Symbol name [DIODE], mode [Normal], part [1] changed to [DIODE_1_N]
+      Warning :     Symbol name [LED0603-R], mode [Normal], part [1] changed to [LED0603-R_1_N]
+      Warning :     Symbol name [KF350-3P], mode [Normal], part [1] changed to [KF350-3P_1_N]
+      Warning :     Rectangle [0mil : -200mil]-[400mil : 0mil] exported as lines.
+      Warning :     Symbol name [Header 2], mode [Normal], part [1] changed to [Header_2_1_N]
+      Warning :     Rectangle [0mil : -300mil]-[300mil : 0mil] exported as lines.
+      Warning :     Symbol name [R1206], mode [Normal], part [1] changed to [R1206_1_N]
+      Warning :     Symbol name [ESP-12F], mode [Normal], part [1] changed to [ESP-12F_1_N]
+      Warning :     Rectangle [200mil : 220mil]-[1100mil : 1420mil] exported as lines.
+      Warning :     Symbol name [Header 6], mode [Normal], part [1] changed to [Header_6_1_N]
+      Warning :     Rectangle [0mil : -700mil]-[275mil : 0mil] exported as lines.
+      Warning :     Symbol name [Micro-USB], mode [Normal], part [1] changed to [Micro-USB_1_N]
+      Warning :     Symbol name [Hole], mode [Normal], part [1] changed to [Hole_1_N]
+      Information : End export of symbol definitions for part
+      Information : Start exporting the symbol definitions for power ports
+      Warning :     End exporting the symbol defintions for power ports
+      Information : Start exporting component definitions
+      Warning :     Component [U2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (AMS1117-3.3).
+      Warning :        Finish exporting component.
+      Warning :     Component [C2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (C0805).
+      Warning :        Finish exporting component.
+      Warning :     Component [P2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (AC220-DC5).
+      Warning :        Finish exporting component.
+      Warning :     Component [P1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (OLED◊˘).
+      Warning :        Finish exporting component.
+      Warning :     Component [OLED1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (OLED∆¡ƒª).
+      Warning :        Finish exporting component.
+      Warning :     Component [U3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (CH340C).
+      Warning :        Finish exporting component.
+      Warning :     Component [R18] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (R0805).
+      Warning :        Finish exporting component.
+      Warning :     Component [R19] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C7] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [S1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (SW-PB).
+      Warning :        Finish exporting component.
+      Warning :     Component [R7] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [S2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R8] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [VR1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (RK09K).
+      Warning :        Finish exporting component.
+      Warning :     Component [R3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R6] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R5] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R4] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C4] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C5] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R17] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R20] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [Q1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (NPN).
+      Warning :        Finish exporting component.
+      Warning :     Component [BEEP1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (BEEP).
+      Warning :        Finish exporting component.
+      Warning :     Component [Q2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JK1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (RELAY).
+      Warning :        Finish exporting component.
+      Warning :     Component [D1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (DIODE).
+      Warning :        Finish exporting component.
+      Warning :     Component [LED1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (LED0603-R).
+      Warning :        Finish exporting component.
+      Warning :     Component [J1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (KF350-3P).
+      Warning :        Finish exporting component.
+      Warning :     Component [LED3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JP1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (Header 2).
+      Warning :     Component [Header 2] changed to [HEADER_2]
+      Warning :        Finish exporting component.
+      Warning :     Component [R15] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R14] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R12] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [Q3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JK2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [D2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [LED2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [J2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R16] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R13] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JP2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R10] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (R1206).
+      Warning :        Finish exporting component.
+      Warning :     Component [R11] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R9] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [U1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (ESP-12F).
+      Warning :        Finish exporting component.
+      Warning :     Component [JP3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (Header 6).
+      Warning :     Component [Header 6] changed to [HEADER_6]
+      Warning :        Finish exporting component.
+      Warning :     Component [JP5] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JP4] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [USB1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (Micro-USB).
+      Warning :     Component [Micro-USB] changed to [MICRO-USB]
+      Warning :        Finish exporting component.
+      Warning :     Component [Q4] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [Q5] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [H1] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :        Exporting component (Hole).
+      Warning :     Component [Hole] changed to [HOLE]
+      Warning :        Finish exporting component.
+      Warning :     Component [H2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [H3] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [H4] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R21] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R2] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [R22] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [C6] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Warning :     Component [JP6] in sheet [C:\Users\·Ø«Ï¡’\AppData\Local\Temp\Qjz7413.tmp] doesn't have a library reference
+      Information : End exporting component definitions
+      Information : Start exporting component definitions for power ports
+      Warning :     End exporting component definitions for powerports
+      Information : Start export of netlist
+      Information : Start export of component instances
+      Information : End export of component instances
+      Information : Start export of nets
+      Information : End export of nets
+      Information : End export of netlist
+      Information : Sheet name [esp8266-dev] changed to [esp8266_dev]
+      Information : Start exporting the objects for sheet [esp8266-dev]
+      Information : Start WIRES export
+      Information : End WIRES export
+      Information : Start BUSES export
+      Information : End BUSES export
+      Information : Start PORTS export
+      Information : End PORTS export
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     P-CAD doesn't support object type [Parameter]
+      Warning :     Exporting powerport at [1200mil : 5800mil] as component with designator [GND1]
+      Warning :     Exporting powerport at [2700mil : 6200mil] as component with designator [GND2]
+      Warning :     Exporting powerport at [1000mil : 6200mil] as component with designator [P3V31]
+      Warning :     Exporting powerport at [2500mil : 4500mil] as component with designator [GND3]
+      Warning :     Exporting powerport at [2500mil : 4300mil] as component with designator [PP51]
+      Warning :     Exporting powerport at [900mil : 3400mil] as component with designator [GND4]
+      Warning :     Exporting powerport at [900mil : 3200mil] as component with designator [PP52]
+      Warning :     Exporting powerport at [800mil : 3300mil] as component with designator [P3V32]
+      Warning :     Exporting powerport at [1000mil : 2800mil] as component with designator [P3V33]
+      Warning :     Exporting powerport at [1000mil : 2500mil] as component with designator [GND5]
+      Warning :     Exporting powerport at [4700mil : 6400mil] as component with designator [GND6]
+      Warning :     Exporting powerport at [5100mil : 6300mil] as component with designator [P3V34]
+      Warning :     Exporting powerport at [800mil : 700mil] as component with designator [GND7]
+      Warning :     Exporting powerport at [4100mil : 1500mil] as component with designator [GND8]
+      Warning :     Exporting powerport at [3300mil : 900mil] as component with designator [GND9]
+      Warning :     Exporting powerport at [800mil : 1700mil] as component with designator [PP53]
+      Warning :     Exporting powerport at [7800mil : 5500mil] as component with designator [GND10]
+      Warning :     Exporting powerport at [8600mil : 5500mil] as component with designator [GND11]
+      Warning :     Exporting powerport at [9500mil : 5200mil] as component with designator [GND12]
+      Warning :     Exporting powerport at [7800mil : 6800mil] as component with designator [P3V35]
+      Warning :     Exporting powerport at [600mil : 6700mil] as component with designator [P3V36]
+      Warning :     Exporting powerport at [3600mil : 6400mil] as component with designator [P3V37]
+      Warning :     Exporting powerport at [8600mil : 6800mil] as component with designator [P3V38]
+      Warning :     Exporting powerport at [5300mil : 1500mil] as component with designator [PP54]
+      Warning :     Exporting powerport at [1800mil : 2400mil] as component with designator [GND13]
+      Warning :     Exporting powerport at [1400mil : 2700mil] as component with designator [PP55]
+      Warning :     Exporting powerport at [6700mil : 6800mil] as component with designator [PP56]
+      Warning :     Exporting powerport at [6700mil : 5600mil] as component with designator [GND14]
+      Warning :     Exporting powerport at [4300mil : 2800mil] as component with designator [GND15]
+      Warning :     Exporting powerport at [2400mil : 2600mil] as component with designator [GND16]
+      Warning :     Exporting powerport at [2400mil : 3400mil] as component with designator [P3V39]
+      Warning :     Exporting powerport at [4300mil : 4400mil] as component with designator [PP57]
+      Warning :     Exporting powerport at [7000mil : 2700mil] as component with designator [GND17]
+      Warning :     Exporting powerport at [7000mil : 4300mil] as component with designator [PP58]
+      Warning :     Exporting powerport at [9700mil : 3900mil] as component with designator [GND18]
+      Warning :     Exporting powerport at [9600mil : 2700mil] as component with designator [P3V310]
+      Warning :     Exporting powerport at [9600mil : 2600mil] as component with designator [GND19]
+      Warning :     Exporting powerport at [2700mil : 3800mil] as component with designator [GND20]
+      Warning :     Exporting powerport at [2700mil : 3900mil] as component with designator [PP59]
+      Warning :     Exporting powerport at [9800mil : 3100mil] as component with designator [PP510]
+      Warning :     Exporting powerport at [9500mil : 6900mil] as component with designator [P3V311]
+      Warning :     Exporting powerport at [8500mil : 2700mil] as component with designator [GND21]
+      Warning :     Exporting powerport at [8500mil : 2800mil] as component with designator [P3V312]
+      Information : End exporting the objects for sheet [esp8266-dev]
+EndLog

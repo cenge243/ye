@@ -1,0 +1,70 @@
+Removed Pin From Net: NetName=NetBEEP1_2 Pin=R2-2
+Removed Pin From Net: NetName=GND Pin=U1-9
+Removed Pin From Net: NetName=NetR6_2 Pin=U1-10
+Removed Pin From Net: NetName=IO2 Pin=U1-11
+Removed Pin From Net: NetName=IO0 Pin=U1-12
+Removed Pin From Net: NetName=RX0 Pin=U1-15
+Removed Pin From Net: NetName=TX0 Pin=U1-16
+Removed Member From Class: ClassName=esp8266-dev Member=R2
+Change Component Footprint: Designator=BEEP1 Old Footprint=BEEP 6.5x12x6 New Footprint=BEEP 5x9x5.5
+Change Component Footprint: Designator=U1 Old Footprint=ESP-12S Module New Footprint=ESP-12F
+Change Component Comment : Designator=U1 Old Comment=ESP12S New Comment=ESP-12F
+Change Component Comment : Designator=BEEP1 Old Comment=Œﬁ‘¥∑‰√˘∆˜£¨SFN-12055PA6.5 New Comment=∑‰√˘∆˜
+Change component parameters: Designator = "U1" ("U1"); Footprint = "ESP-12S Module"; UniqueID = "\FQSUHWWB" ("\FQSUHWWB")
+Change component parameters (AddParameter): Name = "ComponentLink1Description"; Value = "https://item.taobao.com/item.htm?spm=a230r.1.14.16.7936779aLpl9hx&id=603026391738&ns=1&abbucket=9#detail"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=JP3(HDR2.54-LI-6P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP4(HDR2.54-LI-2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP5(HDR2.54-LI-6P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=+5 Pin=BEEP1-1
+Added Pin To Net: NetName=3V3 Pin=JP3-5
+Added Pin To Net: NetName=GND Pin=JP3-6
+Added Pin To Net: NetName=+5 Pin=JP4-1
+Added Pin To Net: NetName=GND Pin=JP4-2
+Added Pin To Net: NetName=+5 Pin=JP5-1
+Added Pin To Net: NetName=IO16 Pin=JP5-4
+Added Pin To Net: NetName=3V3 Pin=JP5-5
+Added Pin To Net: NetName=GND Pin=JP5-6
+Added Pin To Net: NetName=BEEP Pin=U1-5
+Added Pin To Net: NetName=RELAY2 Pin=U1-6
+Added Pin To Net: NetName=RELAY1 Pin=U1-7
+Added Pin To Net: NetName=GND Pin=U1-15
+Added Pin To Net: NetName=NetR6_2 Pin=U1-16
+Added Pin To Net: NetName=IO2 Pin=U1-17
+Added Pin To Net: NetName=IO0 Pin=U1-18
+Added Pin To Net: NetName=I2C1-SDA Pin=U1-19
+Added Pin To Net: NetName=I2C1-SCL Pin=U1-20
+Added Pin To Net: NetName=RX0 Pin=U1-21
+Added Pin To Net: NetName=TX0 Pin=U1-22
+Added Pin To Net: NetName=3V3 Pin=VR1-1
+Added Pin To Net: NetName=CS0 Pin=JP3-1
+Added Pin To Net: NetName=CS0 Pin=U1-9
+Added Net: Name=CS0
+Added Pin To Net: NetName=IO9 Pin=JP5-2
+Added Pin To Net: NetName=IO9 Pin=U1-11
+Added Net: Name=IO9
+Added Pin To Net: NetName=IO10 Pin=JP5-3
+Added Pin To Net: NetName=IO10 Pin=U1-12
+Added Net: Name=IO10
+Added Pin To Net: NetName=MISO Pin=JP3-2
+Added Pin To Net: NetName=MISO Pin=U1-10
+Added Net: Name=MISO
+Added Pin To Net: NetName=MOSI Pin=JP3-4
+Added Pin To Net: NetName=MOSI Pin=U1-13
+Added Net: Name=MOSI
+Added Pin To Net: NetName=SCLK Pin=JP3-3
+Added Pin To Net: NetName=SCLK Pin=U1-14
+Added Net: Name=SCLK
+Added Member To Class: ClassName=esp8266-dev Member=Component JP3 ≈≈’Î
+Added Member To Class: ClassName=esp8266-dev Member=Component JP4 ≈≈’Î
+Added Member To Class: ClassName=esp8266-dev Member=Component JP5 ≈≈’Î
+Added Room: Name=esp8266-dev

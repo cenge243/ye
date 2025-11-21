@@ -1,0 +1,4 @@
+Removed Pin From Net: NetName=SCLK Pin=JP3-3
+Removed Pin From Net: NetName=MOSI Pin=JP3-4
+Added Pin To Net: NetName=MOSI Pin=JP3-3
+Added Pin To Net: NetName=SCLK Pin=JP3-4

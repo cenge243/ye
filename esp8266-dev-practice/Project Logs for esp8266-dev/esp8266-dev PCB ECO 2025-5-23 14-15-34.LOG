@@ -1,0 +1,380 @@
+Added Component: Designator=BEEP1(BEEP 5x9x5.5)
+Added Component: Designator=C1(0805_C)
+Added Component: Designator=C2(0805_C)
+Added Component: Designator=C3(0805_C)
+Added Component: Designator=C4(0805_C)
+Added Component: Designator=C5(0805_C)
+Added Component: Designator=C6(0805_C)
+Added Component: Designator=C7(0805_C)
+Added Component: Designator=D1(SOD-123)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_9093.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-123"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C8598"; VariantName = "[No Variations]"
+Added Component: Designator=D2(SOD-123)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_9093.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-123"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C8598"; VariantName = "[No Variations]"
+Added Component: Designator=J1(KF350-3P)
+Added Component: Designator=J2(KF350-3P)
+Added Component: Designator=JK1(SRD-C_B)
+Added Component: Designator=JK2(SRD-C_B)
+Added Component: Designator=JP1(KF128-5.08-2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP2(KF128-5.08-2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP3(HDR2.54-LI-6P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP4(HDR2.54-LI-2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP5(HDR2.54-LI-6P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=JP6(HDR2.54-LI-2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=LED1(LED 0805R)
+Add component (AddParameter): Name = "分类"; Value = "光电"; VariantName = "[No Variations]"
+Added Component: Designator=LED2(LED 0805R)
+Add component (AddParameter): Name = "分类"; Value = "光电"; VariantName = "[No Variations]"
+Added Component: Designator=LED3(LED 0805R)
+Add component (AddParameter): Name = "分类"; Value = "光电"; VariantName = "[No Variations]"
+Added Component: Designator=OLED1(0.96OLED)
+Added Component: Designator=P1(HDR2.54-M-LI-4×2P)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P2(AC-DC-250)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "New link"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://item.taobao.com/item.htm?_u=5b79ata6c41&id=607589409974&skuId=4332108580840&spm=a1z09.2.0.0.40612e8dUh0q05"; VariantName = "[No Variations]"
+Added Component: Designator=Q1(SOT23-3N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_2507.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C2150"; VariantName = "[No Variations]"
+Added Component: Designator=Q2(SOT23-3N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_2507.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C2150"; VariantName = "[No Variations]"
+Added Component: Designator=Q3(SOT23-3N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_2507.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C2150"; VariantName = "[No Variations]"
+Added Component: Designator=Q4(SOT23-3N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_2507.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C2150"; VariantName = "[No Variations]"
+Added Component: Designator=Q5(SOT23-3N)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "供应商链接"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "http://www.szlcsc.com/product/details_2507.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SuppliersPartNumber"; Value = "C2150"; VariantName = "[No Variations]"
+Added Component: Designator=R1(0805_R)
+Added Component: Designator=R2(0805_R)
+Added Component: Designator=R3(0805_R)
+Added Component: Designator=R4(0805_R)
+Added Component: Designator=R5(0805_R)
+Added Component: Designator=R6(0805_R)
+Added Component: Designator=R7(0805_R)
+Added Component: Designator=R8(0805_R)
+Added Component: Designator=R9(0805_R)
+Added Component: Designator=R10(1206_R)
+Added Component: Designator=R11(1206_R)
+Added Component: Designator=R12(0805_R)
+Added Component: Designator=R13(0805_R)
+Added Component: Designator=R14(0805_R)
+Added Component: Designator=R15(0805_R)
+Added Component: Designator=R16(0805_R)
+Added Component: Designator=R17(0805_R)
+Added Component: Designator=R18(0805_R)
+Added Component: Designator=R19(0805_R)
+Added Component: Designator=R20(0805_R)
+Added Component: Designator=R21(0805_R)
+Added Component: Designator=R22(0805_R)
+Added Component: Designator=S1(TSW SMD-3*6*2.5)
+Added Component: Designator=S2(TSW SMD-3*6*2.5)
+Added Component: Designator=U1(ESP-12F)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://item.taobao.com/item.htm?spm=a230r.1.14.16.7936779aLpl9hx&id=603026391738&ns=1&abbucket=9#detail"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U2(SOT89_N)
+Add component (AddParameter): Name = "3DModel"; Value = "SOT-89-3_L4.3-W2.5-H1.6-LS4.1-P1.50"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Add into BOM"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Channel ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Convert to PCB"; Value = "yes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Device"; Value = "AMS1117-3.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Group ID"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part Class"; Value = "Extend"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "link"; Value = "https://item.szlcsc.com/236145.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Youtai Semiconductor Co., Ltd."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part"; Value = "AMS1117-3.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Origin Footprint"; Value = "SOT-89_L4.5-W2.5-P1.50-LS4.2-BR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reuse Block"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "LCSC"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part"; Value = "C347256"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Symbol"; Value = "AMS1117-3.3"; VariantName = "[No Variations]"
+Added Component: Designator=U3(SOP16_M)
+Added Component: Designator=USB1(USB-micro_B)
+Added Component: Designator=VR1(XV09223NPV-20F)
+Added Pin To Net: NetName=+5 Pin=BEEP1-1
+Added Pin To Net: NetName=NetBEEP1_2 Pin=BEEP1-2
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=3V3 Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=3V3 Pin=C2-2
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=3V3 Pin=C3-2
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=+5 Pin=C4-2
+Added Pin To Net: NetName=GND Pin=C5-1
+Added Pin To Net: NetName=+5 Pin=C5-2
+Added Pin To Net: NetName=GND Pin=C6-1
+Added Pin To Net: NetName=ADC Pin=C6-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=NetC7_2 Pin=C7-2
+Added Pin To Net: NetName=NetD1_1 Pin=D1-1
+Added Pin To Net: NetName=+5 Pin=D1-2
+Added Pin To Net: NetName=NetD2_1 Pin=D2-1
+Added Pin To Net: NetName=+5 Pin=D2-2
+Added Pin To Net: NetName=RELAY-NC1 Pin=J1-1
+Added Pin To Net: NetName=RELAY-COM1 Pin=J1-2
+Added Pin To Net: NetName=RELAY-NO1 Pin=J1-3
+Added Pin To Net: NetName=RELAY-NC2 Pin=J2-1
+Added Pin To Net: NetName=RELAY-COM2 Pin=J2-2
+Added Pin To Net: NetName=RELAY-NO2 Pin=J2-3
+Added Pin To Net: NetName=+5 Pin=JK1-1
+Added Pin To Net: NetName=NetD1_1 Pin=JK1-2
+Added Pin To Net: NetName=RELAY-COM1 Pin=JK1-3
+Added Pin To Net: NetName=RELAY-NO1 Pin=JK1-4
+Added Pin To Net: NetName=RELAY-NC1 Pin=JK1-5
+Added Pin To Net: NetName=+5 Pin=JK2-1
+Added Pin To Net: NetName=NetD2_1 Pin=JK2-2
+Added Pin To Net: NetName=RELAY-COM2 Pin=JK2-3
+Added Pin To Net: NetName=RELAY-NO2 Pin=JK2-4
+Added Pin To Net: NetName=RELAY-NC2 Pin=JK2-5
+Added Pin To Net: NetName=NIN Pin=JP1-1
+Added Pin To Net: NetName=LIN Pin=JP1-2
+Added Pin To Net: NetName=NIN Pin=JP2-1
+Added Pin To Net: NetName=NIN Pin=JP2-2
+Added Pin To Net: NetName=CS0 Pin=JP3-1
+Added Pin To Net: NetName=MISO Pin=JP3-2
+Added Pin To Net: NetName=MOSI Pin=JP3-3
+Added Pin To Net: NetName=SCLK Pin=JP3-4
+Added Pin To Net: NetName=ADC Pin=JP3-5
+Added Pin To Net: NetName=GND Pin=JP3-6
+Added Pin To Net: NetName=+5 Pin=JP4-1
+Added Pin To Net: NetName=GND Pin=JP4-2
+Added Pin To Net: NetName=+5 Pin=JP5-1
+Added Pin To Net: NetName=IO9 Pin=JP5-2
+Added Pin To Net: NetName=IO10 Pin=JP5-3
+Added Pin To Net: NetName=IO16 Pin=JP5-4
+Added Pin To Net: NetName=3V3 Pin=JP5-5
+Added Pin To Net: NetName=GND Pin=JP5-6
+Added Pin To Net: NetName=3V3 Pin=JP6-1
+Added Pin To Net: NetName=GND Pin=JP6-2
+Added Pin To Net: NetName=NetLED1_1 Pin=LED1-1
+Added Pin To Net: NetName=NetD1_1 Pin=LED1-2
+Added Pin To Net: NetName=NetLED2_1 Pin=LED2-1
+Added Pin To Net: NetName=NetD2_1 Pin=LED2-2
+Added Pin To Net: NetName=NetLED3_1 Pin=LED3-1
+Added Pin To Net: NetName=GND Pin=LED3-2
+Added Pin To Net: NetName=GND Pin=P1-1
+Added Pin To Net: NetName=GND Pin=P1-1
+Added Pin To Net: NetName=3V3 Pin=P1-2
+Added Pin To Net: NetName=3V3 Pin=P1-2
+Added Pin To Net: NetName=I2C1-SCL Pin=P1-3
+Added Pin To Net: NetName=I2C1-SCL Pin=P1-3
+Added Pin To Net: NetName=I2C1-SDA Pin=P1-4
+Added Pin To Net: NetName=I2C1-SDA Pin=P1-4
+Added Pin To Net: NetName=GND Pin=P2-G
+Added Pin To Net: NetName=LIN Pin=P2-L
+Added Pin To Net: NetName=NIN Pin=P2-N
+Added Pin To Net: NetName=+5 Pin=P2-V
+Added Pin To Net: NetName=NetQ1_1 Pin=Q1-1
+Added Pin To Net: NetName=GND Pin=Q1-2
+Added Pin To Net: NetName=NetBEEP1_2 Pin=Q1-3
+Added Pin To Net: NetName=NetQ2_1 Pin=Q2-1
+Added Pin To Net: NetName=GND Pin=Q2-2
+Added Pin To Net: NetName=NetD1_1 Pin=Q2-3
+Added Pin To Net: NetName=NetQ3_1 Pin=Q3-1
+Added Pin To Net: NetName=GND Pin=Q3-2
+Added Pin To Net: NetName=NetD2_1 Pin=Q3-3
+Added Pin To Net: NetName=NetQ4_1 Pin=Q4-1
+Added Pin To Net: NetName=RTS Pin=Q4-2
+Added Pin To Net: NetName=nRST Pin=Q4-3
+Added Pin To Net: NetName=NetQ5_1 Pin=Q5-1
+Added Pin To Net: NetName=DTR Pin=Q5-2
+Added Pin To Net: NetName=IO0 Pin=Q5-3
+Added Pin To Net: NetName=EN Pin=R1-1
+Added Pin To Net: NetName=3V3 Pin=R1-2
+Added Pin To Net: NetName=NetR2_1 Pin=R2-1
+Added Pin To Net: NetName=3V3 Pin=R2-2
+Added Pin To Net: NetName=nRST Pin=R3-1
+Added Pin To Net: NetName=3V3 Pin=R3-2
+Added Pin To Net: NetName=IO0 Pin=R4-1
+Added Pin To Net: NetName=3V3 Pin=R4-2
+Added Pin To Net: NetName=IO2 Pin=R5-1
+Added Pin To Net: NetName=3V3 Pin=R5-2
+Added Pin To Net: NetName=GND Pin=R6-1
+Added Pin To Net: NetName=NetR6_2 Pin=R6-2
+Added Pin To Net: NetName=NetR7_1 Pin=R7-1
+Added Pin To Net: NetName=nRST Pin=R7-2
+Added Pin To Net: NetName=NetR8_1 Pin=R8-1
+Added Pin To Net: NetName=IO0 Pin=R8-2
+Added Pin To Net: NetName=BEEP Pin=R9-1
+Added Pin To Net: NetName=NetQ1_1 Pin=R9-2
+Added Pin To Net: NetName=LIN Pin=R10-1
+Added Pin To Net: NetName=RELAY-NC1 Pin=R10-2
+Added Pin To Net: NetName=LIN Pin=R11-1
+Added Pin To Net: NetName=RELAY-NC2 Pin=R11-2
+Added Pin To Net: NetName=NetLED1_1 Pin=R12-1
+Added Pin To Net: NetName=+5 Pin=R12-2
+Added Pin To Net: NetName=NetLED2_1 Pin=R13-1
+Added Pin To Net: NetName=+5 Pin=R13-2
+Added Pin To Net: NetName=3V3 Pin=R14-1
+Added Pin To Net: NetName=NetLED3_1 Pin=R14-2
+Added Pin To Net: NetName=RELAY1 Pin=R15-1
+Added Pin To Net: NetName=NetQ2_1 Pin=R15-2
+Added Pin To Net: NetName=RELAY2 Pin=R16-1
+Added Pin To Net: NetName=NetQ3_1 Pin=R16-2
+Added Pin To Net: NetName=DTR Pin=R17-1
+Added Pin To Net: NetName=NetQ4_1 Pin=R17-2
+Added Pin To Net: NetName=RX0 Pin=R18-1
+Added Pin To Net: NetName=NetR18_2 Pin=R18-2
+Added Pin To Net: NetName=TX0 Pin=R19-1
+Added Pin To Net: NetName=NetR19_2 Pin=R19-2
+Added Pin To Net: NetName=RTS Pin=R20-1
+Added Pin To Net: NetName=NetQ5_1 Pin=R20-2
+Added Pin To Net: NetName=NetR21_1 Pin=R21-1
+Added Pin To Net: NetName=NetR2_1 Pin=R21-2
+Added Pin To Net: NetName=ADC Pin=R22-1
+Added Pin To Net: NetName=NetR22_2 Pin=R22-2
+Added Pin To Net: NetName=GND Pin=S1-1
+Added Pin To Net: NetName=NetR7_1 Pin=S1-2
+Added Pin To Net: NetName=GND Pin=S2-1
+Added Pin To Net: NetName=NetR8_1 Pin=S2-2
+Added Pin To Net: NetName=nRST Pin=U1-1
+Added Pin To Net: NetName=ADC Pin=U1-2
+Added Pin To Net: NetName=EN Pin=U1-3
+Added Pin To Net: NetName=IO16 Pin=U1-4
+Added Pin To Net: NetName=BEEP Pin=U1-5
+Added Pin To Net: NetName=RELAY2 Pin=U1-6
+Added Pin To Net: NetName=RELAY1 Pin=U1-7
+Added Pin To Net: NetName=3V3 Pin=U1-8
+Added Pin To Net: NetName=CS0 Pin=U1-9
+Added Pin To Net: NetName=MISO Pin=U1-10
+Added Pin To Net: NetName=IO9 Pin=U1-11
+Added Pin To Net: NetName=IO10 Pin=U1-12
+Added Pin To Net: NetName=MOSI Pin=U1-13
+Added Pin To Net: NetName=SCLK Pin=U1-14
+Added Pin To Net: NetName=GND Pin=U1-15
+Added Pin To Net: NetName=NetR6_2 Pin=U1-16
+Added Pin To Net: NetName=IO2 Pin=U1-17
+Added Pin To Net: NetName=IO0 Pin=U1-18
+Added Pin To Net: NetName=I2C1-SDA Pin=U1-19
+Added Pin To Net: NetName=I2C1-SCL Pin=U1-20
+Added Pin To Net: NetName=RX0 Pin=U1-21
+Added Pin To Net: NetName=TX0 Pin=U1-22
+Added Pin To Net: NetName=GND Pin=U2-1
+Added Pin To Net: NetName=3V3 Pin=U2-2
+Added Pin To Net: NetName=3V3 Pin=U2-2
+Added Pin To Net: NetName=+5 Pin=U2-3
+Added Pin To Net: NetName=GND Pin=U3-1
+Added Pin To Net: NetName=NetR18_2 Pin=U3-2
+Added Pin To Net: NetName=NetR19_2 Pin=U3-3
+Added Pin To Net: NetName=NetC7_2 Pin=U3-4
+Added Pin To Net: NetName=D_P Pin=U3-5
+Added Pin To Net: NetName=D_N Pin=U3-6
+Added Pin To Net: NetName=DTR Pin=U3-13
+Added Pin To Net: NetName=RTS Pin=U3-14
+Added Pin To Net: NetName=+5 Pin=U3-16
+Added Pin To Net: NetName=+5 Pin=USB1-1
+Added Pin To Net: NetName=D_N Pin=USB1-2
+Added Pin To Net: NetName=D_P Pin=USB1-3
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=NetR21_1 Pin=VR1-1
+Added Pin To Net: NetName=NetR22_2 Pin=VR1-2
+Added Pin To Net: NetName=GND Pin=VR1-3
+Added Member To Class: ClassName=esp8266-dev Member=Component BEEP1 蜂鸣器
+Added Member To Class: ClassName=esp8266-dev Member=Component C1 0.1uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C2 0.1uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C3 10uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C4 0.1uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C5 10uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C6 0.1uF
+Added Member To Class: ClassName=esp8266-dev Member=Component C7 0.1uF
+Added Member To Class: ClassName=esp8266-dev Member=Component D1 1N4148W
+Added Member To Class: ClassName=esp8266-dev Member=Component D2 1N4148W
+Added Member To Class: ClassName=esp8266-dev Member=Component J1 KF350-3P
+Added Member To Class: ClassName=esp8266-dev Member=Component J2 KF350-3P
+Added Member To Class: ClassName=esp8266-dev Member=Component JK1 RELAY
+Added Member To Class: ClassName=esp8266-dev Member=Component JK2 RELAY
+Added Member To Class: ClassName=esp8266-dev Member=Component JP1 接线端子
+Added Member To Class: ClassName=esp8266-dev Member=Component JP2 接线端子
+Added Member To Class: ClassName=esp8266-dev Member=Component JP3 排针
+Added Member To Class: ClassName=esp8266-dev Member=Component JP4 排针
+Added Member To Class: ClassName=esp8266-dev Member=Component JP5 排针
+Added Member To Class: ClassName=esp8266-dev Member=Component JP6 排针
+Added Member To Class: ClassName=esp8266-dev Member=Component LED1
+Added Member To Class: ClassName=esp8266-dev Member=Component LED2
+Added Member To Class: ClassName=esp8266-dev Member=Component LED3
+Added Member To Class: ClassName=esp8266-dev Member=Component OLED1 NC
+Added Member To Class: ClassName=esp8266-dev Member=Component P1 排母
+Added Member To Class: ClassName=esp8266-dev Member=Component P2 AC220-DC5
+Added Member To Class: ClassName=esp8266-dev Member=Component Q1 SS8050
+Added Member To Class: ClassName=esp8266-dev Member=Component Q2 SS8050
+Added Member To Class: ClassName=esp8266-dev Member=Component Q3 SS8050
+Added Member To Class: ClassName=esp8266-dev Member=Component Q4 SS8050
+Added Member To Class: ClassName=esp8266-dev Member=Component Q5 SS8050
+Added Member To Class: ClassName=esp8266-dev Member=Component R1 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R2 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R3 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R4 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R5 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R6 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R7 470R
+Added Member To Class: ClassName=esp8266-dev Member=Component R8 470R
+Added Member To Class: ClassName=esp8266-dev Member=Component R9 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R10 0R
+Added Member To Class: ClassName=esp8266-dev Member=Component R11 0R
+Added Member To Class: ClassName=esp8266-dev Member=Component R12 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R13 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R14 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R15 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R16 2.2K
+Added Member To Class: ClassName=esp8266-dev Member=Component R17 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R18 470R
+Added Member To Class: ClassName=esp8266-dev Member=Component R19 470R
+Added Member To Class: ClassName=esp8266-dev Member=Component R20 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R21 10K
+Added Member To Class: ClassName=esp8266-dev Member=Component R22 NC
+Added Member To Class: ClassName=esp8266-dev Member=Component S1 GT-TC060A-H025-L1
+Added Member To Class: ClassName=esp8266-dev Member=Component S2 GT-TC060A-H025-L1
+Added Member To Class: ClassName=esp8266-dev Member=Component U1 ESP-12F
+Added Member To Class: ClassName=esp8266-dev Member=Component U2 AMS1117-3.3
+Added Member To Class: ClassName=esp8266-dev Member=Component U3 CH340C
+Added Member To Class: ClassName=esp8266-dev Member=Component USB1 Micro-USB
+Added Member To Class: ClassName=esp8266-dev Member=Component VR1 10K
+Added Room: Name=esp8266-dev

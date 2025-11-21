@@ -1,0 +1,9 @@
+Change Component Footprint: Designator=LED1 Old Footprint=LED 0603R New Footprint=LED 0805R
+Change Component Footprint: Designator=LED2 Old Footprint=LED 0603R New Footprint=LED 0805R
+Change Component Footprint: Designator=LED3 Old Footprint=LED 0603R New Footprint=LED 0805R
+Change Component Comment : Designator=LED1 Old Comment=0603ÌùÆ¬LEDºìÉ« New Comment=
+Change Component Comment : Designator=LED2 Old Comment=0603ÌùÆ¬LEDºìÉ« New Comment=
+Change Component Comment : Designator=LED3 Old Comment=0603ÌùÆ¬LEDºìÉ« New Comment=
+Change Component Description : Designator=LED1 Old Description=C84263 New Description=
+Change Component Description : Designator=LED2 Old Description=C84263 New Description=
+Change Component Description : Designator=LED3 Old Description=C84263 New Description=

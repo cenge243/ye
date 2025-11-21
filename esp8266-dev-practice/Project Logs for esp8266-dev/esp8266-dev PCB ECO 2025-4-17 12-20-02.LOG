@@ -1,0 +1,8 @@
+Added Component: Designator=U4(USB-micro_B)
+Added Pin To Net: NetName=+5 Pin=U4-1
+Added Pin To Net: NetName=D_N Pin=U4-2
+Added Pin To Net: NetName=D_P Pin=U4-3
+Added Pin To Net: NetName=GND Pin=U4-5
+Added Pin To Net: NetName=GND Pin=U4-5
+Added Pin To Net: NetName=GND Pin=U4-5
+Added Member To Class: ClassName=esp8266-dev Member=Component U4 USB_Micro_5S_B

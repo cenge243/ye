@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=TX0 Pin=R18-1
+Removed Pin From Net: NetName=RX0 Pin=R19-1
+Change Component Footprint: Designator=C1 Old Footprint=0603_C New Footprint=0805_C
+Added Component: Designator=H1(M3x10_L)
+Added Component: Designator=H2(M3x10_L)
+Added Component: Designator=H3(M3x10_L)
+Added Component: Designator=H4(M3x10_L)
+Added Pin To Net: NetName=GND Pin=H1-1
+Added Pin To Net: NetName=GND Pin=H2-1
+Added Pin To Net: NetName=GND Pin=H3-1
+Added Pin To Net: NetName=GND Pin=H4-1
+Added Pin To Net: NetName=RX0 Pin=R18-1
+Added Pin To Net: NetName=TX0 Pin=R19-1
+Added Member To Class: ClassName=esp8266-dev Member=Component H1 Hole
+Added Member To Class: ClassName=esp8266-dev Member=Component H2 Hole
+Added Member To Class: ClassName=esp8266-dev Member=Component H3 Hole
+Added Member To Class: ClassName=esp8266-dev Member=Component H4 Hole
+Added Room: Name=esp8266-dev

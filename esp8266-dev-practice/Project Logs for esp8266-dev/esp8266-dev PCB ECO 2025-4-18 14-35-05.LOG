@@ -1,0 +1,21 @@
+Change Component Description : Designator=LED1 Old Description= New Description=0805LED  C84256
+Change Component Description : Designator=LED2 Old Description= New Description=0805LED  C84256
+Change Component Description : Designator=LED3 Old Description= New Description=0805LED  C84256
+Change Component Description : Designator=JP3 Old Description=2.54 6p 直针 New Description=2.54 6p 直针
+C2337   从40P中掰
+Change Component Description : Designator=JP5 Old Description=2.54 6p 直针 New Description=2.54 6p 直针
+C2337   从40P中掰
+Change Component Description : Designator=JK1 Old Description=C35449
+5V继电器，SRD-05VDC-SL-C New Description=C35449
+5V继电器，SRD-05VDC-SL-C
+
+Change Component Description : Designator=JK2 Old Description=C35449
+5V继电器，SRD-05VDC-SL-C New Description=C35449
+5V继电器，SRD-05VDC-SL-C
+
+Change Component Description : Designator=BEEP1 Old Description=C96102 New Description=C122600
+Change Component Description : Designator=P1 Old Description=C2977588 New Description=C2977588
+
+Change Component Description : Designator=U1 Old Description=WiFi模组
+C82891 New Description=WiFi模组
+C82891  贵

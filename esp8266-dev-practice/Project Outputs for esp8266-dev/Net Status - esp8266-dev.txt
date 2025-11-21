@@ -1,0 +1,62 @@
+Net Status Report
+Filename     : E:\pcb»­°å\esp8266-dev.PcbDoc
+Date         : 2025/10/31
+Time         : 10:01:57
+Time Elapsed : 00:00:00
+
+Nets, Layer, Length
+    +5, Signal Layers Only, 177.0382mm
+    3V3, Signal Layers Only, 161.5367mm
+    ADC, Signal Layers Only, 47.0637mm
+    BEEP, Signal Layers Only, 26.6022mm
+    CS0, Signal Layers Only, 41.7299mm
+    DTR, Signal Layers Only, 22.967mm
+    D_N, Signal Layers Only, 16.1408mm
+    D_P, Signal Layers Only, 15.3882mm
+    EN, Signal Layers Only, 3.2235mm
+    GND, Signal Layers Only, 35.6062mm
+    I2C1-SCL, Signal Layers Only, 37.6133mm
+    I2C1-SDA, Signal Layers Only, 38.2391mm
+    IO0, Signal Layers Only, 101.7937mm
+    IO10, Signal Layers Only, 30.2163mm
+    IO16, Signal Layers Only, 9.8065mm
+    IO2, Signal Layers Only, 5.1135mm
+    IO9, Signal Layers Only, 29.3711mm
+    LIN, Signal Layers Only, 57.8655mm
+    MISO, Signal Layers Only, 40.4405mm
+    MOSI, Signal Layers Only, 36.3756mm
+    NIN, Signal Layers Only, 25.328mm
+    NetBEEP1_2, Signal Layers Only, 14.8717mm
+    NetC7_2, Signal Layers Only, 4.8468mm
+    NetD1_1, Signal Layers Only, 17.6625mm
+    NetD2_1, Signal Layers Only, 35.3215mm
+    NetLED1_1, Signal Layers Only, 2.95mm
+    NetLED2_1, Signal Layers Only, 4.7218mm
+    NetLED3_1, Signal Layers Only, 4.23mm
+    NetQ1_1, Signal Layers Only, 16.0679mm
+    NetQ2_1, Signal Layers Only, 7.6647mm
+    NetQ3_1, Signal Layers Only, 5.7465mm
+    NetQ4_1, Signal Layers Only, 8.2134mm
+    NetQ5_1, Signal Layers Only, 13.3092mm
+    NetR18_2, Signal Layers Only, 6.0123mm
+    NetR19_2, Signal Layers Only, 4.5673mm
+    NetR21_1, Signal Layers Only, 7.9057mm
+    NetR22_2, Signal Layers Only, 8.3154mm
+    NetR2_1, Signal Layers Only, 4.83mm
+    NetR6_2, Signal Layers Only, 7.0491mm
+    NetR7_1, Signal Layers Only, 4.1361mm
+    NetR8_1, Signal Layers Only, 4.354mm
+    RELAY-COM1, Signal Layers Only, 23.5mm
+    RELAY-COM2, Signal Layers Only, 24.4414mm
+    RELAY-NC1, Signal Layers Only, 17.7923mm
+    RELAY-NC2, Signal Layers Only, 38.0379mm
+    RELAY-NO1, Signal Layers Only, 10.3354mm
+    RELAY-NO2, Signal Layers Only, 11.5781mm
+    RELAY1, Signal Layers Only, 34.8244mm
+    RELAY2, Signal Layers Only, 51.5946mm
+    RTS, Signal Layers Only, 11.0921mm
+    RX0, Signal Layers Only, 62.8199mm
+    SCLK, Signal Layers Only, 21.4663mm
+    TX0, Signal Layers Only, 65.1774mm
+    nRST, Signal Layers Only, 113.5712mm
+count : 54

@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=+5 Pin=U4-1
+Removed Pin From Net: NetName=D_N Pin=U4-2
+Removed Pin From Net: NetName=D_P Pin=U4-3
+Removed Pin From Net: NetName=GND Pin=U4-5
+Removed Pin From Net: NetName=GND Pin=U4-5
+Removed Pin From Net: NetName=GND Pin=U4-5
+Removed Member From Class: ClassName=esp8266-dev Member=U4
+Added Component: Designator=USB1(USB-micro_B)
+Added Pin To Net: NetName=+5 Pin=USB1-1
+Added Pin To Net: NetName=D_N Pin=USB1-2
+Added Pin To Net: NetName=D_P Pin=USB1-3
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Pin To Net: NetName=GND Pin=USB1-5
+Added Member To Class: ClassName=esp8266-dev Member=Component USB1 Micro-USB
